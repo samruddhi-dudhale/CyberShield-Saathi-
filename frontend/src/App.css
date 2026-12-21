@@ -1,0 +1,180 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f8ff;
+  color: #172554;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  box-shadow: 0 2px 12px #0000000d;
+}
+
+.navbar h2 {
+  color: #123c82;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+}
+
+.login-btn, .primary-btn {
+  background: #155eef;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.hero {
+  min-height: 430px;
+  padding: 75px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #eaf2ff, #dce9ff);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tag {
+  color: #155eef;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #155eef;
+}
+
+.hero p {
+  color: #475569;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.shield {
+  font-size: 150px;
+  margin: 20px;
+}
+
+.tools {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.tools h2 {
+  font-size: 30px;
+}
+
+.section-subtitle {
+  color: #64748b;
+  margin: 12px 0 35px;
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.tool-card {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  text-align: left;
+  box-shadow: 0 5px 20px #0000000b;
+  border: 1px solid #e5edfa;
+}
+
+.tool-card span {
+  font-size: 35px;
+}
+
+.tool-card h3 {
+  margin: 17px 0 10px;
+}
+
+.tool-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.bottom-banner {
+  margin: 20px 8% 55px;
+  padding: 40px;
+  text-align: center;
+  color: white;
+  background: #123c82;
+  border-radius: 15px;
+}
+
+.bottom-banner p {
+  margin-top: 12px;
+  color: #dbeafe;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+  background: white;
+}
+
+@media (max-width: 750px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .shield {
+    font-size: 90px;
+  }
+
+  .tool-grid {
+    grid-template-columns: 1fr;
+  }
+}
