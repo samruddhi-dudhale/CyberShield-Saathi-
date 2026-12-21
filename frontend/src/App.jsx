@@ -1,6 +1,7 @@
 
 
 import { useState, useEffect } from 'react';
+import { createWorker } from 'tesseract.js';
 import {
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
@@ -255,6 +256,8 @@ function App() {
   const [rescueType, setRescueType] = useState('');
   const [assistantQuestion, setAssistantQuestion] = useState('');
   const [assistantReply, setAssistantReply] = useState('');
+  const [screenshot, setScreenshot] = useState(null);
+const [ocrText, setOcrText] = useState('');
   useEffect(() => {
     return onAuthStateChanged(auth, setUser);
   }, []);
@@ -294,6 +297,31 @@ function App() {
   };
 
   if (user) {
+    const handleScreenshotChange = (event) => {
+  const file = event.target.files[0];
+
+  if (file) {
+    setScreenshot(file);
+    setOcrText('');
+  }
+};
+const scanScreenshot = async () => {
+  if (!screenshot) {
+    alert('Please upload a screenshot first.');
+    return;
+  }
+
+  try {
+    const worker = await createWorker('eng');
+    const result = await worker.recognize(screenshot);
+
+    setOcrText(result.data.text);
+    await worker.terminate();
+  } catch (error) {
+    console.error('OCR Error:', error);
+    alert('Unable to read screenshot.');
+  }
+};
     return (
       <div className="dashboard-layout">
         <aside className="sidebar">
