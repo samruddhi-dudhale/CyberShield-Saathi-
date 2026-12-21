@@ -1,0 +1,292 @@
+
+> frontend@0.0.0 dev
+> vite --host 0.0.0.0
+
+
+  VITE v8.4.5  ready in 438 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.0.13.38:5173/  eth0
+  ➜  press h + enter to show help
+12:28:13 PM [vite] (client) Pre-transform error: Transform failed with 1 error:
+
+[PARSE_ERROR] Expected `}` but found `:`
+     ╭─[ src/App.jsx:615:13 ]
+     │
+ 615 │           ) : (
+     │             ┬  
+     │             ╰── `}` expected
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+12:28:13 PM [vite] (client) dependency optimized: react-dom/client
+12:28:13 PM [vite] (client) optimized dependencies changed. reloading
+12:28:15 PM [vite] (client) Pre-transform error: Transform failed with 1 error:
+
+[PARSE_ERROR] Expected `}` but found `:`
+     ╭─[ src/App.jsx:615:13 ]
+     │
+ 615 │           ) : (
+     │             ┬  
+     │             ╰── `}` expected
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+12:28:15 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Expected `}` but found `:`
+     ╭─[ src/App.jsx:615:13 ]
+     │
+ 615 │           ) : (
+     │             ┬  
+     │             ╰── `}` expected
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:28:21 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Expected `}` but found `:`
+     ╭─[ src/App.jsx:615:13 ]
+     │
+ 615 │           ) : (
+     │             ┬  
+     │             ╰── `}` expected
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:28:31 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Expected `}` but found `:`
+     ╭─[ src/App.jsx:615:13 ]
+     │
+ 615 │           ) : (
+     │             ┬  
+     │             ╰── `}` expected
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:32:40 PM [vite] (client) Pre-transform error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:620:12 ]
+     │
+ 620 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+12:32:40 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:620:12 ]
+     │
+ 620 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:32:45 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:620:12 ]
+     │
+ 620 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:32:50 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:620:12 ]
+     │
+ 620 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:36:32 PM [vite] (client) Pre-transform error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:610:12 ]
+     │
+ 610 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+12:36:33 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:610:12 ]
+     │
+ 610 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:36:36 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:610:12 ]
+     │
+ 610 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:36:37 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:610:12 ]
+     │
+ 610 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:36:41 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:610:12 ]
+     │
+ 610 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:37:30 PM [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+     ╭─[ src/App.jsx:610:12 ]
+     │
+ 610 │           )}
+     │            │ 
+     │            ╰─ 
+─────╯
+
+  Plugin: vite:oxc
+  File: /workspaces/CyberShield-Saathi-/frontend/src/App.jsx
+      at transformWithOxc (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7548:19)
+      at TransformPluginContext.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:7623:26)
+      at measureHook (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2271:20)
+      at file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2298:10
+      at mutablePlugin.<computed> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/@vitejs/devtools-vite/dist/index.mjs:2257:11)
+      at TransformPluginContext.<anonymous> (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:35529:27)
+      at EnvironmentPluginContainer.transform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:9138:51)
+      at async loadAndTransform (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:19892:26)
+      at async viteTransformMiddleware (file:///workspaces/CyberShield-Saathi-/frontend/node_modules/vite/dist/node/chunks/node.js:20115:20)
+12:48:03 PM [vite] (client) dependencies optimized: firebase/app, firebase/auth, firebase/firestore
